@@ -8,3 +8,4 @@
 * [REST API](REST-API)
 * [Development Guide](Development-Guide)
 * [Home](Home)
+* [What Changed?](What's Changed)
