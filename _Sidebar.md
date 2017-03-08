@@ -8,6 +8,7 @@
 * [Where do I start?](Where-do-I-start)
  * [WDIS Feeds?](Where-do-I-start-Feeds)
  * [WDIS Integrations?](Where-do-I-start-Integrations)
+ * [WDIS Confidence?](Where-do-I-start-Confidence)
 * [Development Guide](Development-Guide)
  * [Client SDKs](SDK)
  * [REST API](REST-API)
