@@ -32,7 +32,7 @@ If you've never worked on a GitHub project, [this is a good piece](https://guide
 * [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  
 * [Project Page](http://csirtgadgets.org/collective-intelligence-framework/)
 
-# COPYRIGHT AND LICENCE
+# COPYRIGHT AND LICENSE
 
 Copyright (C) 2017 [the CSIRT Gadgets Foundation](http://csirtgadgets.org)
 
