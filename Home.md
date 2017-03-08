@@ -12,11 +12,16 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
 
 and as always, contributions [welcome!](https://github.com/csirtgadgets/bearded-avenger/issues/new).
 
-# Playbook's
+# the EasyButton
+In most cases; the default SQLite install should take 5-10min and look something like:  
 
-* [Ubuntu16LTS](Ubuntu16LTS)
-* [CentOS72](CentOS72)
-* [Ubuntu14LTS](Ubuntu14LTS)
+1. pull the [latest release of the DeploymentKit](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/releases)  
+1. bash the easy-button  
+```
+$ tar -zxvf bearded-avenger-deploymentkit-3.0.x.tar.gz
+$ cd bearded-avenger-deploymentkit-3.0.x
+$ sudo bash easybutton.sh
+```
 
 # Getting Involved
 There are many ways to get involved with the project. If you have a new and exciting feature, or even a simple bugfix, simply [fork the repo](https://help.github.com/articles/fork-a-repo), create some simple test cases, [generate a pull-request](https://help.github.com/articles/using-pull-requests) and give yourself credit!
