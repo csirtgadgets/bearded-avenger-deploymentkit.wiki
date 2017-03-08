@@ -8,6 +8,7 @@ Ubuntu 16 LTS is the operating system in which CIF is developed against and is t
 
  * [Known Issues](https://github.com/csirtgadgets/bearded-avenger/issues?labels=bug&state=open)  
  * [FAQ](FAQ)
+ * [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  
 
 and as always, contributions [welcome!](https://github.com/csirtgadgets/bearded-avenger/issues/new).
 
