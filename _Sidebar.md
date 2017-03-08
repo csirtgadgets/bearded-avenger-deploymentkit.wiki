@@ -7,6 +7,7 @@
 * [Hardware](Hardware)
 * [Where do I start?](Where-do-I-start)
 * [Where do I start with Feeds?](Where-do-I-start-Feeds)
+* [Where do I start with Integrations?](Where-do-I-start-Integrations)
 * [Client SDKs](SDK)
 * [REST API](REST-API)
 * [Development Guide](Development-Guide)
