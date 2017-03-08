@@ -2,7 +2,7 @@
 These integrations assume you have the [python SDK](https://github.com/csirtgadgets/cif-sdk-py) and successfully installed and a valid ~/.cif.yml config. Installing the python client is as easy as:
 
   ```bash
-$ sudo pip cifsdk>=3.0.0a10
+$ pip cifsdk>=3.0.0a10
   ```
 
 # Starter Feeds
