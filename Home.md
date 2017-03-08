@@ -23,20 +23,5 @@ $ cd bearded-avenger-deploymentkit-3.0.x
 $ sudo bash easybutton.sh
 ```
 
-# Getting Involved
-There are many ways to get involved with the project. If you have a new and exciting feature, or even a simple bugfix, simply [fork the repo](https://help.github.com/articles/fork-a-repo), create some simple test cases, [generate a pull-request](https://help.github.com/articles/using-pull-requests) and give yourself credit!
-
-If you've never worked on a GitHub project, [this is a good piece](https://guides.github.com/activities/contributing-to-open-source) for getting started.
-
-* [How To Contribute](contributing.md)  
-* [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  
-* [Project Page](http://csirtgadgets.org/collective-intelligence-framework/)
-
-# COPYRIGHT AND LICENSE
-
-Copyright (C) 2017 [the CSIRT Gadgets Foundation](http://csirtgadgets.org)
-
-Free use of this software is granted under the terms of the [Mozilla Public License (MPLv2)](https://www.mozilla.org/en-US/MPL/2.0/).
-
 ##### Fine Print
 _bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, non-LTS-release ubuntu, etc...) are highly discouraged and are generally not supported. unless you have giant truck-loads of cash. then we'll consider it... maybe._
