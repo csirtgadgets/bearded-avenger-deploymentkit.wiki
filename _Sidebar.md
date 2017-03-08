@@ -13,4 +13,5 @@
  * [Client SDKs](SDK)
  * [REST API](REST-API)
 * [What Changed?](What's Changed)
+* [Getting Involved](Getting-Involved)
 * [Home](Home)
