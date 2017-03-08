@@ -1,4 +1,5 @@
 * [Asking for help](#asking-for-help)
+* [Why is google.com in my feed?](#google-feed)
 * [DNS Warnings](#dns-warnings)
 
 ## Asking for help
@@ -11,6 +12,16 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
  * recent logs as a result of the problem
  * use something like [Github Gists](https://gist.github.com/) to paste the relevant information
  * *BE SURE TO OBFUSCATE SENSITIVE DATA*
+
+## Google Feed
+
+This happens when you're doing something like this:
+
+```
+$ cif --itype fqdn --tags malware
+```
+
+and missing the `--feed` flag. This flag applies a whitelist to the feed before it's sent back to your client. Retry with this flag.
 
 ## DNS Warnings
 * this can be an EC2-like instance, but be ware of the network activity coming from the box, it could be flagged as malicious, check with your provider's policies
