@@ -26,3 +26,6 @@ If you've never worked on a GitHub project, [this is a good piece](https://guide
 * [How To Contribute](contributing.md)  
 * [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  
 * [Project Page](http://csirtgadgets.org/collective-intelligence-framework/)
+
+##### Fine Print
+_bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, non-LTS-release ubuntu, etc...) are highly discouraged and are generally not supported_
