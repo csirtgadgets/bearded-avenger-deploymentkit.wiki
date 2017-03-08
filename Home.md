@@ -32,5 +32,11 @@ If you've never worked on a GitHub project, [this is a good piece](https://guide
 * [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  
 * [Project Page](http://csirtgadgets.org/collective-intelligence-framework/)
 
+# COPYRIGHT AND LICENCE
+
+Copyright (C) 2017 [the CSIRT Gadgets Foundation](http://csirtgadgets.org)
+
+Free use of this software is granted under the terms of the GNU Lesser General Public License (LGPLv3). For details see the files `COPYING` included with the distribution.
+
 ##### Fine Print
 _bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, non-LTS-release ubuntu, etc...) are highly discouraged and are generally not supported. unless you have giant truck-loads of cash. then we'll consider it... maybe._
