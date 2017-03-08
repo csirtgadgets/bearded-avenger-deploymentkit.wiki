@@ -1,15 +1,18 @@
 * [FAQ](FAQ)
+* [Hardware](Hardware)
+
 * Playbook's
  * [Ubuntu16LTS](Ubuntu16LTS)
  * [CentOS7](CentOS7)
  * [Ubuntu14LTS](Ubuntu14LTS)
  * [Docker](Docker)
-* [Hardware](Hardware)
+
 * [Where do I start?](Where-do-I-start)
-* [Where do I start with Feeds?](Where-do-I-start-Feeds)
-* [Where do I start with Integrations?](Where-do-I-start-Integrations)
-* [Client SDKs](SDK)
-* [REST API](REST-API)
+ * [WDIS Feeds?](Where-do-I-start-Feeds)
+ * [WDIS Integrations?](Where-do-I-start-Integrations)
+
 * [Development Guide](Development-Guide)
-* [Home](Home)
+ * [Client SDKs](SDK)
+ * [REST API](REST-API)
 * [What Changed?](What's Changed)
+* [Home](Home)
