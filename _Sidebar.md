@@ -1,8 +1,9 @@
-* Installation Guides
+* Playbook's
  * [Ubuntu16LTS](Ubuntu16LTS)
  * [CentOS7](CentOS7)
  * [Ubuntu14LTS](Ubuntu14LTS)
  * [Docker](Docker)
+* [Hardware](Hardware)
 * [Client SDKs](SDK)
 * [REST API](REST-API)
 * [Development Guide](Development-Guide)
