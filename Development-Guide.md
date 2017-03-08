@@ -1,4 +1,8 @@
 # Development Guide
+
+* [REST-API](REST-API)
+* [Client SDK](Client-SDK)
+
 ## Some of the tools we use:
 
 * [PyCharm](https://www.jetbrains.com/pycharm/)
