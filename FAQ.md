@@ -1,5 +1,3 @@
-# FAQ
-
 * [Asking for help](#asking-for-help)
 * [DNS Warnings](#dns-warnings)
 
