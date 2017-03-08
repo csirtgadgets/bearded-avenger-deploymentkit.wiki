@@ -4,7 +4,7 @@
 
 Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 up and running using the latest stable [release](https://github.com/csirtgadgets/bearded-avenger/releases) using a combination of bash and ansible. 
 
-Ubuntu 16 LTS is the operating system in which CIF is developed against and is the most commonly used. RHEL/CentOS are the second most common platforms used by the community, but lags in community support. If you run into a problem, be sure to first checkout:
+[Ubuntu 16 LTS](Ubuntu16LTS) is the operating system in which CIFv3 is developed against and is the most commonly used. [RHEL/CentOS](CentOS72) are the second most common platforms used by the community, but lags in community support. If you run into a problem, be sure to first checkout:
 
  * [Known Issues](https://github.com/csirtgadgets/bearded-avenger/issues?labels=bug&state=open)  
  * [FAQ](FAQ)
@@ -12,7 +12,7 @@ Ubuntu 16 LTS is the operating system in which CIF is developed against and is t
 
 and as always, contributions [welcome!](https://github.com/csirtgadgets/bearded-avenger/issues/new).
 
-# Playbooks
+# Playbook's
 
 * [Ubuntu16LTS](Ubuntu16LTS)
 * [CentOS72](CentOS72)
