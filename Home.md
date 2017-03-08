@@ -36,7 +36,7 @@ If you've never worked on a GitHub project, [this is a good piece](https://guide
 
 Copyright (C) 2017 [the CSIRT Gadgets Foundation](http://csirtgadgets.org)
 
-Free use of this software is granted under the terms of the GNU Lesser General Public License (LGPLv3). For details see the files `COPYING` included with the distribution.
+Free use of this software is granted under the terms of the [Mozilla Public License (MPLv2)](https://www.mozilla.org/en-US/MPL/2.0/).
 
 ##### Fine Print
 _bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, non-LTS-release ubuntu, etc...) are highly discouraged and are generally not supported. unless you have giant truck-loads of cash. then we'll consider it... maybe._
