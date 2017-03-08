@@ -1,7 +1,7 @@
 # Development Guide
 
 * [REST-API](REST-API)
-* [Client SDK](Client-SDK)
+* [Python SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
 
 ## Some of the tools we use:
 
