@@ -1,4 +1,5 @@
-# TODO
+# UNDER CONSTRUCTION
+
 # Overview
 
 This describes the resources that make up the CIFv3 REST API. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new).
@@ -11,7 +12,7 @@ This describes the resources that make up the CIFv3 REST API. If you have any pr
 - [Parameters](#parameters)
 
 ## Examples
-1. Routes
+###Routes
 ```
 $ curl localhost:5000
 {
@@ -30,7 +31,7 @@ $ curl localhost:5000
 }
 ```
 
-1. Simple Filters
+###Simple Filters
 ```
 $ curl -H ... -i "https://localhost/indicators?q=example.com"
 $ curl -H ... -i "https://localhost/indicators?itype=ipv4&limit=5"
@@ -57,7 +58,7 @@ Blank fields are can be included as 'null' or omitted.
 
 ### Basic
 ```bash
-$ curl -v -H "Authorization: Token token=1234" -i https://localhost/indicators 
+$ curl -v -H "Authorization: Token token=1234" -i https://localhost/indicators?indicator=example.com
 
 > GET / HTTP/1.1
 > User-Agent: curl/7.37.0
@@ -71,7 +72,7 @@ $ curl -v -H "Authorization: Token token=1234" -i https://localhost/indicators
 < Server: Werkzeug/0.11.10 Python/3.5.2
 < Date: Wed, 08 Mar 2017 00:59:29 GMT
 
-[]
+{"status":"success","data":[{"lasttime":"2017-03-08T01:07:20.190000Z","tlp":"amber","description":null,"id":1,"indicator":"example.com","firsttime":"2017-03-08T01:07:10.700000Z","count":4,"group":"everyone","reporttime":"2017-03-08T01:07:20.190000Z","itype":"fqdn","tags":["search"],"provider":"admin","confidence":10.0}]}
 ```
 
 ### Query
@@ -79,10 +80,6 @@ $ curl -v -H "Authorization: Token token=1234" -i https://localhost/indicators
 $ curl -i -k -H "Authorization: Token token=1234..." 'https://localhost/indicators?itype=ipv4&limit=1'
 []
 ```
-_an expanded version of this can be found [here](APIQueryExpanded)_
-
-## Root Endpoint
-The root endpoint for the API is `/`.
 
 ## Parameters
 Many API methods take optional parameters. For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
