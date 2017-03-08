@@ -3,7 +3,6 @@
  * [CentOS7](CentOS7)
  * [Ubuntu14LTS](Ubuntu14LTS)
  * [Docker](Docker)
- * [AWS](AWS)
 * [Integration Guides](IntegrationGuides)
 * [Client SDKs](SDK)
 * [Development](API)
