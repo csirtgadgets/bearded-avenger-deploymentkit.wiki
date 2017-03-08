@@ -1,24 +1,53 @@
 # TODO
 # Overview
 
-This describes the resources that make up the CIFv3 REST API. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new)
+This describes the resources that make up the CIFv3 REST API. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new).
 
+- [Examples](#examples)
 - [Current Version](#current-version)
 - [Authorization](#authorization)
 - [Schema](#schema)
 - [Root Endpoint](#root-endpoint)
 - [Parameters](#parameters)
 
+## Examples
+1. Routes
+```
+$ curl localhost:5000
+{
+  "DELETE /tokens": "delete a token or set of tokens",
+  "GET /": "this message",
+  "GET /feed": "filter for a data-set, aggregate and apply respective whitelist",
+  "GET /help": "this message",
+  "GET /help/confidence": "get a list of confidence values",
+  "GET /indicators": "search for a set of indicators",
+  "GET /ping": "ping the router interface",
+  "GET /search": "search for an indicator",
+  "GET /tokens": "search for a set of tokens",
+  "PATCH /token": "update a token",
+  "POST /indicators": "post indicators to the router",
+  "POST /tokens": "create a token or set of tokens"
+}
+```
+
+1. Simple Filters
+```
+$ curl -H ... -i "https://localhost/indicators?q=example.com"
+$ curl -H ... -i "https://localhost/indicators?itype=ipv4&limit=5"
+$ curl -H ... -i "https://localhost/indicators?provider=csirtg.io"
+$ curl -H ... -i "https://localhost/indicators?cc=us"
+$ curl -H ... -i "https://localhost/indicators?itype=ipv4&tags=scanner&feed=1"
+$ curl -H ... -i "https://localhost/indicators?tags=botnet,zeus&confidence=65&cc=us"
+
 ## Current Version
 By default, all requests receive the **v3** of the API. We encourage you to explicitly request this version via the `Accept` header.
 
     Accept: application/vnd.cif.v3+json
 
-
 ## Authorization
 
 ```bash
-$ curl -H "Accept: application/vnd.cif.v3+json" -H "Authorization: Token token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a" https://localhost
+$ curl -H "Authorization: Token token=1234" https://localhost
 ```
 
 ## Schema
@@ -28,25 +57,26 @@ Blank fields are can be included as 'null' or omitted.
 
 ### Basic
 ```bash
-$ curl -H ... -i https://localhost/indicators -H "Authorization: Token token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a"
+$ curl -v -H "Authorization: Token token=1234" -i https://localhost/indicators 
 
-HTTP/1.0 200 OK
-Date: Mon, 01 Dec 2014 13:09:43 GMT
-Date: Mon, 01 Dec 2014 13:09:43 GMT
-Content-Type: application/json
+> GET / HTTP/1.1
+> User-Agent: curl/7.37.0
+> Host: localhost:5000
+> Accept: */*
+> 
+* HTTP 1.0, assume close after body
+< HTTP/1.0 200 OK
+< Content-Type: application/json
+< Content-Length: 592
+< Server: Werkzeug/0.11.10 Python/3.5.2
+< Date: Wed, 08 Mar 2017 00:59:29 GMT
 
 []
 ```
 
 ### Query
 ```bash
-$ curl -i -k -H "Accept: application/vnd.cif.v3+json" -H "Authorization: Token token=0b0bc0da9d596462ab4fbeaf1243318d164cd4371d59e96688570b0f65f45162" 'https://localhost/indicators?itype=ipv4&limit=1'
-
-HTTP/1.1 200 OK
-Date: Thu, 04 Dec 2014 17:46:54 GMT
-Content-Length: 1734
-Content-Type: application/json
-
+$ curl -i -k -H "Authorization: Token token=1234..." 'https://localhost/indicators?itype=ipv4&limit=1'
 []
 ```
 _an expanded version of this can be found [here](APIQueryExpanded)_
@@ -81,12 +111,3 @@ reporttime|string| Reported timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Greater than or 
 firsttime|string| First seen machine generated timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Greater than or equal to
 lasttime|string| Last seen machine generated timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Less than or equal to
 limit|int|limit the results returned
-
-Examples include:
-
-```bash
-$ curl -H ... -i "https://localhost/indicators?cc=us"
-$ curl -H ... -i "https://localhost/indicators?q=example.com"
-$ curl -H ... -i "https://localhost/indicators?indicators=1.2.3.4&provider=csirtg.io"
-$ curl -H ... -i "https://localhost/indicators?tags=botnet,zeus&confidence=65&cc=us"
-```
