@@ -4,7 +4,7 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
 
 **DO NOT TRY TO INSTALL via `python setup.py install`, CIF is a somewhat complex framework, use the easybuttons.**
 
-# Installation Playbooks
+# Playbooks
 
 * [Ubuntu16LTS](Ubuntu16LTS)
 * [CentOS72](CentOS72)
