@@ -1,9 +1,7 @@
-# Development Guide
-
 * [REST-API](REST-API)
 * [Python SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
 
-## Some of the tools we use:
+## Some of the development tools we use:
 
 * [PyCharm](https://www.jetbrains.com/pycharm/)
 * [VirtualenvWrapper](https://virtualenvwrapper.readthedocs.org/en/latest/)
