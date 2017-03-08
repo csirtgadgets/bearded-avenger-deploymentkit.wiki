@@ -1,6 +1,6 @@
 # Getting Started
 
-**DO NOT TRY TO INSTALL via `python setup.py install`, CIF has many moving parts, the DeploymentKit will take care of the heavy lifting using state of the art frameworks like Ansible.**
+**DO NOT TRY TO INSTALL via `python setup.py install`, CIF has many moving parts, the DeploymentKit will take care of the heavy lifting (with the help of Ansible).**
 
 Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 up and running using the latest stable [release](https://github.com/csirtgadgets/bearded-avenger/releases) using a combination of bash and ansible. 
 
