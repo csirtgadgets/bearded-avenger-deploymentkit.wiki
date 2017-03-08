@@ -5,6 +5,7 @@
  * [Ubuntu14LTS](Ubuntu14LTS)
  * [Docker](Docker)
 * [Hardware](Hardware)
+* [Where do I start?](Where do I start?)
 * [Client SDKs](SDK)
 * [REST API](REST-API)
 * [Development Guide](Development-Guide)
