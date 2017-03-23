@@ -12,7 +12,7 @@ This describes the resources that make up the CIFv3 REST API. If you have any pr
 - [Parameters](#parameters)
 
 ## Examples
-###Routes
+### Routes
 ```
 $ curl localhost:5000
 {
@@ -32,7 +32,7 @@ $ curl localhost:5000
 }
 ```
 
-###Simple Filters
+### Simple Filters
 ```
 $ curl -H ... -i "https://localhost/indicators?q=example.com"
 $ curl -H ... -i "https://localhost/indicators?itype=ipv4&limit=5"
@@ -40,22 +40,7 @@ $ curl -H ... -i "https://localhost/indicators?provider=csirtg.io"
 $ curl -H ... -i "https://localhost/indicators?cc=us"
 $ curl -H ... -i "https://localhost/indicators?itype=ipv4&tags=scanner&feed=1"
 $ curl -H ... -i "https://localhost/indicators?tags=botnet,zeus&confidence=65&cc=us"
-
-## Current Version
-By default, all requests receive the **v3** of the API. We encourage you to explicitly request this version via the `Accept` header.
-
-    Accept: application/vnd.cif.v3+json
-
-## Authorization
-
-```bash
-$ curl -H "Authorization: Token token=1234" https://localhost
 ```
-
-## Schema
-All data is sent and received as JSON.
-
-Blank fields are can be included as 'null' or omitted.
 
 ### Basic
 ```bash
@@ -88,6 +73,22 @@ $ curl -i -k -H "Content-Type: application/json" -XDELETE -H "Authorization: Tok
 $ curl -i -k -H "Content-Type: application/json" -XDELETE -H "Authorization: Token token=1234..." 'https://localhost/indicators' -d '{"indicator":"example.com"}'
 $ curl -i -k -H "Content-Type: application/json" -XDELETE -H "Authorization: Token token=1234..." 'https://localhost/indicators' -d '{"indicator":"example.com", "provider":"openphish.com"}'
 ```
+
+## Current Version
+By default, all requests receive the **v3** of the API. We encourage you to explicitly request this version via the `Accept` header.
+
+    Accept: application/vnd.cif.v3+json
+
+## Authorization
+
+```bash
+$ curl -H "Authorization: Token token=1234" https://localhost
+```
+
+## Schema
+All data is sent and received as JSON.
+
+Blank fields are can be included as 'null' or omitted.
 
 ## Parameters
 Many API methods take optional parameters. For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
