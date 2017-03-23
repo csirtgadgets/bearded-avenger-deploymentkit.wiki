@@ -5,7 +5,7 @@
 ## Asking for help
 if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
 
- * [SEARCH THE MAILING LIST] (https://groups.google.com/forum/?fromgroups#!forum/ci-framework), there's a lot of good info in there.
+ * [SEARCH THE MAILING LIST](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), there's a lot of good info in there.
  * steps to reproduce the problem
  * release version of your OS, and of CIF
  * your *obfuscated* config
