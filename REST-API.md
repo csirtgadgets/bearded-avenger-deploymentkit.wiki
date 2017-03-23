@@ -27,6 +27,7 @@ $ curl localhost:5000
   "GET /tokens": "search for a set of tokens",
   "PATCH /token": "update a token",
   "POST /indicators": "post indicators to the router",
+  "DELETE /indicators": "delete a set of indicators based on id or filters"
   "POST /tokens": "create a token or set of tokens"
 }
 ```
@@ -79,6 +80,13 @@ $ curl -v -H "Authorization: Token token=1234" -i https://localhost/indicators?i
 ```bash
 $ curl -i -k -H "Authorization: Token token=1234..." 'https://localhost/indicators?itype=ipv4&limit=1'
 []
+```
+
+### DELETE
+```bash
+$ curl -i -k -XDELETE -H "Authorization: Token token=1234..." 'https://localhost/indicators' -d "{'id': '2'}"
+$ curl -i -k -XDELETE -H "Authorization: Token token=1234..." 'https://localhost/indicators' -d "{'indicator': 'example.com'}"
+$ curl -i -k -XDELETE -H "Authorization: Token token=1234..." 'https://localhost/indicators' -d "{'indicator': 'example.com', 'provider':'csirtg.io'}"
 ```
 
 ## Parameters
