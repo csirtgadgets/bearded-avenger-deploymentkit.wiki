@@ -17,6 +17,14 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 ## Hunters off by default
 In the latest default install we're leaving those blank on purpose. We've had numerous issues over the years with new users who didn't quite understand what hunters (formally cif-worker) did, and why the default install wreaked havoc on their system (network traffic, cpu utilization, as hunters churned through messages). There's still some FAQ work to be done around this specific question and the best ways to turn them back on by default..
 
+To turn hunters back on, modify `/etc/cif.env` or `/etc/defaults/cif` to include the following lines:
+
+```
+CIF_HUNTER_THREADS=2
+```
+
+and then restart cif-router.
+
 also see: https://github.com/csirtgadgets/bearded-avenger-deploymentkit/issues/7
 
 ## Google Feed
