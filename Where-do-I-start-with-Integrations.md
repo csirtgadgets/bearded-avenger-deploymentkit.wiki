@@ -3,6 +3,7 @@
 * [Bro](#bro)
 * [Snort](#snort)
 * [Bind|RPZ](#bind)
+* [Splunk](#splunk)
 
 ## Bro
 While focusing on network security monitoring, Bro provides a comprehensive platform for more general network traffic analysis as well. Well grounded in more than 15 years of research, Bro has successfully bridged the traditional gap between academia and operations since its inception. Today, it is relied upon operationally in particular by many scientific environments for securing their cyberinfrastructure. Bro's user community includes major universities, research labs, supercomputing centers, and open-science communities.
@@ -44,3 +45,10 @@ zone "ghiend.com" {type master; file "/etc/namedb";};
 zone "ns1.bwreg.com" {type master; file "/etc/namedb";};
 
 ```
+
+## Splunk
+[Note these are older and may or maynot 100% integrate with v3 yet]
+
+* https://groups.google.com/forum/#!searchin/ci-framework/splunk%7Csort:relevance
+* http://eyeis.net/2012/04/querying-cif-data-from-splunk/
+* http://eyeis.net/2012/09/more-advanced-querying-cif-data-with-splunk/
