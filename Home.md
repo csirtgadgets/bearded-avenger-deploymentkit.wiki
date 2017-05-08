@@ -9,26 +9,6 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
  * [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  
  * [Contributions](https://github.com/csirtgadgets/bearded-avenger/issues/new)  
 
-# Hardware
-## SQLite Instance
-
-* 2-4GB Memory
-* 2-4 Cores (x86_64)
-* 10GB Hard Drive Space
-
-## ElasticSearch Instance
-### ES Nodes
-
-* 2-4GB Memory
-* 2-4 Cores (x86_64)
-* 50GB Hard Drive Space
-
-### Routers
-
-* 2-4GB Memory
-* 2-4 Cores (x86_64)
-* 10GB Hard Drive Space
-
 # the EasyButton.
 _...because we all hate to read._
 
