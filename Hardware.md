@@ -1,16 +1,24 @@
 # Hardware
+## SQLite
+Typically an "all-in-one" instance.
 
-These are typical specs required for an "all-in-one" instance using the default SQLite. Actual requirements may vary depending on amount of data, storage requirements, etc.
+* one node
+* 2-4GB Memory
+* 2-4 Cores (x86_64)
+* 10GB Hard Drive Space
 
-## Small Instance
-* an x86-64bit platform
-* at-least 8GB ram
-* at-least 2 cores
-* at-least 50GB of free (after OS install) disk space
+## ElasticSearch
+Typically elasticsearch is split up among 3 or more nodes, with 2 immutable cif-router instances in front (but behind some kind of load balancer) and a less immutable csirtg-smrt instance off to the side (inserting data through the cif-router load balancer).
 
-## Large Instance
-* an x86-64bit platform
-* at-least 16GB ram
-* at-least 4 cores
-* at-least 100GB of free (after OS install) disk space
-* RAID + LVM knowledge
+### ES Nodes
+
+* 3 nodes
+* 2-4GB Memory (each)
+* 2-4 Cores (x86_64) (each)
+* 50GB Hard Drive Space (each)
+
+### Routers
+
+* 2-4GB Memory (each)
+* 2-4 Cores (x86_64) (each)
+* 10GB Hard Drive Space (each)
