@@ -8,7 +8,7 @@ Typically an "all-in-one" instance.
 * 10GB Hard Drive Space
 
 ## ElasticSearch
-Typically elasticsearch is split up among 3 or more nodes, with 2 immutable cif-router instances in front (but behind some kind of load balancer) and a less immutable csirtg-smrt instance off to the side (inserting data through the cif-router load balancer).
+Typically elasticsearch is split up among 3-5 (or more) nodes, with 2-3 immutable cif-router instances in front (but behind some kind of load balancer) and a less immutable csirtg-smrt instance off to the side (inserting data through the cif-router load balancer).
 
 ### ES Nodes
 
