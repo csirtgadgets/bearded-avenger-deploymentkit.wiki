@@ -7,8 +7,8 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
  * [FAQ](FAQ)
  * [Known Issues](https://github.com/csirtgadgets/bearded-avenger/issues?labels=bug&state=open)  
  * [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  
+ * [Contributions](https://github.com/csirtgadgets/bearded-avenger/issues/new)  
 
-and as always, contributions [welcome!](https://github.com/csirtgadgets/bearded-avenger/issues/new).
 
 # the EasyButton.
 _...because we all hate to read._
