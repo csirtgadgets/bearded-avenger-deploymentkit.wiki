@@ -1,11 +1,10 @@
 # Configure Bind
 
-1.  Edit named.conf  
+1. Edit named.conf  
 
-  ```
-  $ sudo vim /etc/bind/named.conf
-  ```
-
+ ```
+ $ sudo vim /etc/bind/named.conf  
+ ```  
 1. Add the following  
 
   ```
