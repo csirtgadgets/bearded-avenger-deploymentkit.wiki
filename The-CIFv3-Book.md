@@ -26,6 +26,7 @@
 # Chapter 5 - Generating Threat Intelligence feeds
 
 1. [Introducing CIF feeds](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/CIF-Feeds)
+2. [Integrations](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Where-do-I-start-with-Integrations)
 
 # Chapter 6 - CIF API
 
