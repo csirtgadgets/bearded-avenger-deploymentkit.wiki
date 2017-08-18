@@ -23,9 +23,6 @@
 # Chapter 4 - Consuming Threat Intelligence
 
 1. [Creating a feed parsing configuration file](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/ParsingFeeds)
-1. [Tutorial: Parsing a new threat intelligence feed](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Parsing-Feeds-Tutorial)
-1. [Advanced: Alternate methods for parsing data sets](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Alternate-methods-for-fetching-and-parsing-data-sets)
-1. [FAQ: Parsing Feeds](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/FAQ:-Parsing-Feeds)
 
 # Chapter 5 - Generating Threat Intelligence feeds
 
