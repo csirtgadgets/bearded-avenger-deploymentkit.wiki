@@ -12,7 +12,7 @@ Typically elasticsearch is split up among 3-5 (or more) nodes, with 2-3 immutabl
 
 ### ES Nodes
 
-* 3 nodes
+* ~4 nodes (3-data 1-2 masters)
 * 2-4GB Memory (each)
 * 2-4 Cores (x86_64) (each)
 * 50GB Hard Drive Space (each)
