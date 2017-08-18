@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 # Overview
 
 This describes the resources that make up the CIFv3 REST API. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new).
