@@ -17,38 +17,16 @@
 # Chapter 3 - CIF clients
 
 1. [Introducing the CIF client](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Introducing-the-CIF-client)
-1. Web Browser Plugins
+1. [Chrome Plugin](https://github.com/csirtgadgets/cif-chrome)
 
 # Chapter 4 - Consuming Threat Intelligence
 
 1. [Creating a feed parsing configuration file](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/ParsingFeeds)
+1. [Exploring the API](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/REST-API)
+1. [CIF SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
+1. [Bulk Submissions](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Bulk-Submissions)
 
 # Chapter 5 - Generating Threat Intelligence feeds
 
 1. [Introducing CIF feeds](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Where-do-I-start-Feeds)
 2. [Integrations](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Where-do-I-start-with-Integrations)
-
-# Chapter 6 - CIF API
-
-1. [Exploring the API](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/REST-API)
-1. [CIF SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
-1. [Bulk Submissions](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Bulk-Submissions)
-
-# Chapter 8 - CIF Cookbooks
-
-1. [Sharing Threat Intelligence](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Sharing-Threat-Intelligence)
-1. [Contributing Threat Intelligence](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Contributing-Threat-Intelligence)
-
-# Chapter 9 - Administration
-
-1. [Troubleshooting](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Troubleshooting-cif)
-1. [CIFv1 to CIFv2 Migration](Migration)
-1. [Backup and Restore](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Backup-and-Restore)
-1. Distributed Environment
-1. [Monit](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Monit)
-1. [Pruning the ElasticSearch database](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Pruning-the-ElasticSearch-database)
-
-# Chapter 10 - Development
-1. Introduction
-1. [Using GitHub for CIF development](Development_GitHub)
-1. [CIF Architecture Overview](CIF-Architecture-Overview)
