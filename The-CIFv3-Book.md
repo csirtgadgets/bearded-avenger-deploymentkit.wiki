@@ -1,4 +1,3 @@
-# NOT YET COMPLETED
 # Chapter 1 - Introduction
 
 1. [What is the Collective Intelligence Framework (CIF)?](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Introduction)
