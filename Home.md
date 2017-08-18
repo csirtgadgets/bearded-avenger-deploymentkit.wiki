@@ -24,3 +24,20 @@ $ sudo bash easybutton.sh
 
 ##### Fine Print
 _bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, non-LTS-release ubuntu, etc...) are highly discouraged and are generally not supported. unless you have giant truck-loads of cash. then we'll consider it... maybe._
+
+# Architecture
+```
+                                                              cif-gatherer
+                                                               ^        +
+                                                               |        |
+                                                               +        v
+csirtg-smrt +--> cifsdk  +--------->  cif-httpd +------------> cif-router +-----> cif-store +-----> elasticsearch
+                                                               +
+                                           ^                   |        ^
+                                           |                   |        |
+                                           |                   v        +
+                                           |                   cif-hunter
+                                           +
+
+                                        cifsdk
+```
