@@ -48,7 +48,7 @@ When using [cif-smrt](https://github.com/csirtgadgets/massive-octo-spice/wiki/Pa
     "description" : "Scanning Host",
     "altid_tlp" : "white",
     "asn" : "8075",
-    "confidence" : 65,
+    "confidence" : 6,
     "group" : ["everyone"],
     "provider" : "reputation.alienvault.com",
     "indicator" : "13.84.219.191",
