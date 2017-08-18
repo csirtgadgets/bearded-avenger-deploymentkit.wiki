@@ -48,26 +48,26 @@ With those minimum characteristics we would expect that people would apply addit
   ```
   cif --feed --itype url -c 8 --tags phishing --last-day -f json
   ```
-* indicator type: url, Confidence: 75, Type (tags): malware, Period: today, Output format: csv
+* indicator type: url, Confidence: 7, Type (tags): malware, Period: today, Output format: csv
 
   ```
-  cif --feed --itype url -c 75 --tags malware --today -f csv
+  cif --feed --itype url -c 7 --tags malware --today -f csv
   ```
 
 ### Email
 
-* indicator type: email, Confidence: 75, Type (tags): phishing, Period: last-day, Output format: csv
+* indicator type: email, Confidence: 7, Type (tags): phishing, Period: last-day, Output format: csv
   
   ```
-  cif --feed --itype email -c 75 --tags phishing --last-day -f csv
+  cif --feed --itype email -c 7 --tags phishing --last-day -f csv
   ```
 
 ### IPv6
 
-* indicator type: ipv6, Confidence: 75, Type (tags): scanner, Period: today, Output format: csv
+* indicator type: ipv6, Confidence: 7, Type (tags): scanner, Period: today, Output format: csv
   
   ```
-  cif --feed --itype ipv6 -c 75 --tags scanner --today -f csv
+  cif --feed --itype ipv6 -c 7 --tags scanner --today -f csv
   ```
 
 
