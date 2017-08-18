@@ -22,3 +22,9 @@ Typically elasticsearch is split up among 3-5 (or more) nodes, with 2-3 immutabl
 * 2-4GB Memory (each)
 * 2-4 Cores (x86_64) (each)
 * 10GB Hard Drive Space (each)
+
+### SMRT
+
+* 2-4GB Memory
+* 2-4 cores (x86_64)
+* 20 GB Hard Drive Space
