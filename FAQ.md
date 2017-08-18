@@ -1,4 +1,5 @@
 * [Asking for help](#asking-for-help)
+* [I ran the easybutton, but the install failed?](#install-failed)
 * [Why are Hunters off by Default?](#hunters-off-by-default)
 * [Why is google.com in my feed?](#google-feed)
 * [DNS Warnings](#dns-warnings)
@@ -13,6 +14,11 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
  * recent logs as a result of the problem
  * use something like [Github Gists](https://gist.github.com/) to paste the relevant information
  * *BE SURE TO OBFUSCATE SENSITIVE DATA*
+
+## Install Failed
+
+* did you install using [an official deploykit release (eg: a tagged release, NOT from the master branch)?](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/releases)
+* did you check the logs? (`journalctl -u cif-* -n 2000`)
 
 ## Hunters off by default
 In the latest default install we're leaving those blank on purpose. We've had numerous issues over the years with new users who didn't quite understand what hunters (formally cif-worker) did, and why the default install wreaked havoc on their system (network traffic, cpu utilization, as hunters churned through messages). There's still some FAQ work to be done around this specific question and the best ways to turn them back on by default..
