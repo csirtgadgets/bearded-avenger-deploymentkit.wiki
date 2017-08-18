@@ -1,3 +1,4 @@
+# WARNING!!! UBUNTU14 IS NO LONGER SUPPORTED USE UBUNTU16 LTS
 # EasyButton - SQLite (5-10min)
 1. pull the [latest release of the DeploymentKit](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/releases)  
 1. bash the easy-button  
