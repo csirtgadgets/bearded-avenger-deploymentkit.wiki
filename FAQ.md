@@ -19,6 +19,7 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 
 * did you install using [an official deploykit release (eg: a tagged release, NOT from the master branch)?](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/releases)
 * did you check the logs? (`journalctl -u cif-* -n 2000`)
+* *before you log an issue*, make sure to include a snippet of your easybutton run and your logs to help scope what went wrong and where..
 
 ## Hunters off by default
 In the latest default install we're leaving those blank on purpose. We've had numerous issues over the years with new users who didn't quite understand what hunters (formally cif-worker) did, and why the default install wreaked havoc on their system (network traffic, cpu utilization, as hunters churned through messages). There's still some FAQ work to be done around this specific question and the best ways to turn them back on by default..
