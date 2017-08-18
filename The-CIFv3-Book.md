@@ -30,8 +30,8 @@
 
 # Chapter 6 - CIF API
 
-1. [Exploring the API](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/API)
-1. [CIF SDK](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/CIF-SDK)
+1. [Exploring the API](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/REST-API)
+1. [CIF SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
 1. [Bulk Submissions](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Bulk-Submissions)
 
 # Chapter 7 - CIF integration
