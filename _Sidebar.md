@@ -10,7 +10,7 @@
   * [WDIS Integrations?](Where-do-I-start-with-Integrations)
   * [WDIS Confidence?](Where-do-I-start-Confidence)
 * [Development Guide](Development-Guide)
-  * [Client SDKs](SDK)
+  * [https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki](SDK)
   * [REST API](REST-API)
 * [What Changed?](What's-Changed)
 * [Getting Involved](Getting-Involved)
