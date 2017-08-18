@@ -1,4 +1,5 @@
 * [FAQ](FAQ)
+* [the CIF Book](the-cif-book)
 * [Hardware](Hardware)  
 * Playbook's  
   * [Ubuntu16LTS](Ubuntu16LTS)
