@@ -25,7 +25,7 @@
 
 # Chapter 5 - Generating Threat Intelligence feeds
 
-1. [Introducing CIF feeds](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/CIF-Feeds)
+1. [Introducing CIF feeds](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Where-do-I-start-Feeds)
 2. [Integrations](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Where-do-I-start-with-Integrations)
 
 # Chapter 6 - CIF API
@@ -33,16 +33,6 @@
 1. [Exploring the API](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/REST-API)
 1. [CIF SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
 1. [Bulk Submissions](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Bulk-Submissions)
-
-# Chapter 7 - CIF integration
-
-1. [Kibana](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/KibanaGuide)
-1. [Snort](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Snort)
-1. [Bro](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Bro)
-1. [Bind](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Bind)
-1. [Tipping Point](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/TippingPoint)
-1. [PassiveDNS](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/PassiveDNS)
-1. [FireEye](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/FireEye)
 
 # Chapter 8 - CIF Cookbooks
 
