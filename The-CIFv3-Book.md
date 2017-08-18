@@ -8,19 +8,14 @@
 
 # Chapter 2 - Getting Started
 
-1. [Building a CIF Server](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Building-a-CIF-Server)
-1. [Installing CIF](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki)
-1. [Exploring the file system](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Exploring-the-file-system)
-1. [Exploring the CIF binaries](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Exploring-the-CIF-binaries)
-1. [Exploring the network services](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Exploring-the-listening-network-services)
-1. [Exploring the software packages installed](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Exploring-the-software-packages-installed)
+1. [Building a CIF Server](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Hardware)
+1. [Installing CIF](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki#the-easybutton)
 1. [Exploring Tags](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Tags)
 1. [Exploring Confidence](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Confidence)
 1. [Exploring Timestamps](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Timestamp)
 1. [Exploring Whitelisting](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Whitelist)
 1. [Exploring Tokens](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/CIF-tokens)
 1. [Exploring Groups](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/CIF-Groups)
-1. [Exploring the OSINT pre-configured](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Exploring-the-OSINT-pre-configured)
 
 # Chapter 3 - CIF clients
 
