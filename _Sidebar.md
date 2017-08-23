@@ -8,7 +8,7 @@
   * [Docker](Docker)
 * [Where do I start?](Where-do-I-start)
   * [Python Client](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
-  * [Chrome Client](https://github.com/csirtgadgets/bearded-avenger-chrome/wiki)
+  * [Chrome Client](https://github.com/csirtgadgets/bearded-avenger-chrome)
   * [WDIS Feeds?](Where-do-I-start-Feeds)
   * [WDIS Integrations?](Where-do-I-start-with-Integrations)
   * [WDIS Confidence?](Where-do-I-start-Confidence)
