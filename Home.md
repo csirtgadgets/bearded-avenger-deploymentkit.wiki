@@ -23,7 +23,9 @@ $ sudo bash easybutton.sh
 ```
 
 ##### Fine Print
-_bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, non-LTS-release ubuntu, etc...) are highly discouraged and are generally not supported. unless you have giant truck-loads of cash. then we'll consider it... maybe._
+_bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, non-LTS-release ubuntu, etc...) are highly discouraged and are generally not supported. **THIS INCLUDES 'DESKTOP' distro's that have a 'SERVER' counterpart**unless you have giant truck-loads of cash. then we'll consider it... maybe._
+
+Reference: https://groups.google.com/forum/#!topic/ci-framework/2A8Hhv9WG-g
 
 # Architecture
 ```
