@@ -1,5 +1,6 @@
 * [Asking for help](#asking-for-help)
 * [I ran the easybutton, but the install failed?](#install-failed)
+* [Is 'Ubuntu LTS Desktop' supported?](#ubuntu-lts-desktop)
 * [Why are Hunters off by Default?](#hunters-off-by-default)
 * [Why is google.com in my feed?](#google-feed)
 * [DNS Warnings](#dns-warnings)
@@ -54,3 +55,8 @@ and missing the `--feed` flag. This flag applies a whitelist to the feed before 
 * http://www.spamhaus.org/faq/answers.lasso?section=DNSBL%20Usage
 * http://www.team-cymru.org/Services/ip-to-asn.html
 * http://www.bind9.net/BIND-FAQ
+
+## Ubuntu LTS Desktop
+Is the "Desktop" version of Ubuntu LTS supported? No. Use the server version.
+
+https://groups.google.com/forum/#!topic/ci-framework/2A8Hhv9WG-g
