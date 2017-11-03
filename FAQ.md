@@ -4,6 +4,7 @@
 * [Why are Hunters off by Default?](#hunters-off-by-default)
 * [Why is google.com in my feed?](#google-feed)
 * [DNS Warnings](#dns-warnings)
+* [ElasticSearch TroubleShooting](#elasticsearch)
 
 ## Asking for help
 if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
@@ -60,3 +61,12 @@ and missing the `--feed` flag. This flag applies a whitelist to the feed before 
 Is the "Desktop" version of Ubuntu LTS supported? No. Use the server version.
 
 https://groups.google.com/forum/#!topic/ci-framework/2A8Hhv9WG-g
+
+## Elasticsearch
+Elasticsearch has a lot of moving parts- generally troubleshooting starts with checking the cluster health, and figuring out that you probably need to add more memory (up to ~32GB), or past that, new nodes:
+
+1. https://www.google.com/search?q=check+cluster+health
+2. https://discuss.elastic.co/t/how-to-fix-cluster-health-yellow-with-elastic-search/23484
+3. https://www.google.com/search?q=elasticsearch+add+node+to+cluster
+
+Generally- a single node install should have the correct configuration to add new nodes, but in certain instances you may need to rebuild your cluster from scratch.
