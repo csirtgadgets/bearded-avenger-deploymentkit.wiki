@@ -1,5 +1,7 @@
 * [REST-API](REST-API)
 * [Python SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
+* [JavaScript SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-js)
+* [Chrome Client](https://github.com/csirtgadgets/bearded-avenger-chrome)
 
 ## Some of the development tools we use:
 
