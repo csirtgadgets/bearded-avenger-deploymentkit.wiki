@@ -5,6 +5,7 @@
 * [Why is google.com in my feed?](#google-feed)
 * [DNS Warnings](#dns-warnings)
 * [ElasticSearch TroubleShooting](#elasticsearch)
+* [How do I build my own client?](#developmentkit)
 
 ## Asking for help
 if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
@@ -70,3 +71,7 @@ Elasticsearch has a lot of moving parts- generally troubleshooting starts with c
 3. https://www.google.com/search?q=elasticsearch+add+node+to+cluster
 
 Generally- a single node install should have the correct configuration to add new nodes, but in certain instances you may need to rebuild your cluster from scratch.
+
+## Developmentkit
+
+see: https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Development-Guide
