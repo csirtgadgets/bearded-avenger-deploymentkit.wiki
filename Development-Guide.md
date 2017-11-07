@@ -2,6 +2,7 @@
 * [Python SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
 * [JavaScript SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-js)
 * [Chrome Client](https://github.com/csirtgadgets/bearded-avenger-chrome)
+* [PHP SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-php)
 
 ## Some of the development tools we use:
 
