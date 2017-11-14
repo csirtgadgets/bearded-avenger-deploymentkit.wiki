@@ -6,7 +6,7 @@
 * [DNS Warnings](#dns-warnings)
 * [ElasticSearch TroubleShooting](#elasticsearch)
 * [How do I build my own client?](#developmentkit)
-* [What open source feeds come out of the box?](#osint-feeds)
+* [What open source feeds come out of the box?](#what-open-source-feeds-come-out-of-the-box)
 
 ## Asking for help
 if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
