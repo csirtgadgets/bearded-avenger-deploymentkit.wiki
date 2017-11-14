@@ -79,4 +79,6 @@ see: https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Developm
 
 ## What open source feeds come out of the box?
 
+See the current rules directory:
+
 https://github.com/csirtgadgets/bearded-avenger/tree/master/rules/default
