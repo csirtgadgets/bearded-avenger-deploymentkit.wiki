@@ -32,7 +32,11 @@ gathers enrich the data (geo, cc, asn), hunters “pile on more data” (eg: tak
 
 as you query- you’ll see more and more results as they come in. easy to test and see with the openphish feed, where it’s taking lots of urls and turning them into ip addresses over time. (hint: use the —itype|—provider|—tags combo to see the differing datasets as they get generated). 
 
-ref: https://groups.google.com/forum/#!topic/ci-framework/5xX7lTi4dZg
+ref: 
+
+* https://github.com/csirtgadgets/bearded-avenger/tree/master/cif/gatherer 
+* https://github.com/csirtgadgets/bearded-avenger/tree/master/cif/hunter 
+* https://groups.google.com/forum/#!topic/ci-framework/5xX7lTi4dZg
 
 ## Hunters off by default
 In the latest default install we're leaving those blank on purpose. We've had numerous issues over the years with new users who didn't quite understand what hunters (formally cif-worker) did, and why the default install wreaked havoc on their system (network traffic, cpu utilization, as hunters churned through messages). There's still some FAQ work to be done around this specific question and the best ways to turn them back on by default..
