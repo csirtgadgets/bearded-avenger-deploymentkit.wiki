@@ -30,3 +30,8 @@
 
 1. [Introducing CIF feeds](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Where-do-I-start-Feeds)
 2. [Integrations](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Where-do-I-start-with-Integrations)
+
+# Chapter 6 - Hunters and Gathers
+
+1. What are they?
+1. How do I build a new one?
