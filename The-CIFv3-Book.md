@@ -33,5 +33,4 @@
 
 # Chapter 6 - Hunters and Gathers
 
-1. [What are they?](hunters-what-are-they)
-1. [How do I build a new one?](hunters-building-new)
+1. [What are they?](Hunters)
