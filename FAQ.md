@@ -1,6 +1,7 @@
 * [Asking for help](#asking-for-help)
 * [I ran the easybutton, but the install failed?](#install-failed)
 * [Is 'Ubuntu LTS Desktop' supported?](#ubuntu-lts-desktop)
+* [What is a Hunter | Gatherer?](#what-is-a-hunter)
 * [Why are Hunters off by Default?](#hunters-off-by-default)
 * [Why is google.com in my feed?](#google-feed)
 * [DNS Warnings](#dns-warnings)
@@ -24,6 +25,14 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 * did you install using [an official deploykit release (eg: a tagged release, NOT from the master branch)?](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/releases)
 * did you check the logs? (`journalctl -u cif-* -n 2000`)
 * *before you log an issue*, make sure to include a snippet of your easybutton run and your logs to help scope what went wrong and where..
+
+## What is a hunter?
+
+gathers enrich the data (geo, cc, asn), hunters “pile on more data” (eg: take a url and generate an fqdn, ip, etc.. all with lower confidence values of course).
+
+as you query- you’ll see more and more results as they come in. easy to test and see with the openphish feed, where it’s taking lots of urls and turning them into ip addresses over time. (hint: use the —itype|—provider|—tags combo to see the differing datasets as they get generated). 
+
+ref: https://groups.google.com/forum/#!topic/ci-framework/5xX7lTi4dZg
 
 ## Hunters off by default
 In the latest default install we're leaving those blank on purpose. We've had numerous issues over the years with new users who didn't quite understand what hunters (formally cif-worker) did, and why the default install wreaked havoc on their system (network traffic, cpu utilization, as hunters churned through messages). There's still some FAQ work to be done around this specific question and the best ways to turn them back on by default..
