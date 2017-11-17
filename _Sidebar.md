@@ -3,8 +3,7 @@
 * [Hardware](Hardware)  
 * Playbook's  
   * [Ubuntu16LTS](Ubuntu16LTS)
-  * [CentOS7](CentOS7)
-  * [Ubuntu14LTS](Ubuntu14LTS)
+  * [CentOS7](CentOS7) 
 * [Where do I start?](Where-do-I-start)
   * [Python Client](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
   * [Chrome Client](https://github.com/csirtgadgets/bearded-avenger-chrome)
