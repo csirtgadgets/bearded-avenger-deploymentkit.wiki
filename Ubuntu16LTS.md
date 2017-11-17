@@ -1,4 +1,4 @@
-# Ubuntu LTS Server EasyButton (5-10min)
+# Ubuntu LTS Server (5-10min)
 
 ## SQLite 
 1. pull the [latest release of the DeploymentKit](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/releases)  
