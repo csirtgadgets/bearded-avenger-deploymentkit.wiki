@@ -1,6 +1,7 @@
 * [Asking for help](#asking-for-help)
 * [I ran the easybutton, but the install failed?](#install-failed)
 * [Is 'Ubuntu LTS Desktop' supported?](#ubuntu-lts-desktop)
+* [How do I customize the install to my own deployment?](#ansible-site)
 * [What is a Hunter | Gatherer?](#what-is-a-hunter)
 * [Why are Hunters off by Default?](#hunters-off-by-default)
 * [Why is google.com in my feed?](#google-feed)
@@ -25,6 +26,13 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 * did you install using [an official deploykit release (eg: a tagged release, NOT from the master branch)?](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/releases)
 * did you check the logs? (`journalctl -u cif-* -n 2000`)
 * *before you log an issue*, make sure to include a snippet of your easybutton run and your logs to help scope what went wrong and where..
+
+## Ansible Site
+Ansible is your friend- the easybutton is just an example of how to build an all-in-one demo box. Production environments require a bit more TLC. Check out:
+
+* http://docs.ansible.com/ansible/latest/intro_getting_started.html
+* https://github.com/csirtgadgets/bearded-avenger-deploymentkit/blob/master/ubuntu16/site.yml
+* https://galaxy.ansible.com/csirtgadgets/cif/
 
 ## What is a hunter?
 
