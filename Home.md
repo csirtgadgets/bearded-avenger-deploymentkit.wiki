@@ -9,6 +9,13 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
  * [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  .. then email the list.
  * [Contributions](https://github.com/csirtgadgets/bearded-avenger/issues/new)  ... then send a pull-request :)
 
+# Before You Dive Straight In
+ * Check out the [Where do I start?](Where-do-I-start) Page
+ * Glance over [The CIFv3 Book](The-CIFv3-Book)
+
+You don't need to memorize them- just know where they are in case you run into trouble along the way..
+
+
 # the EasyButton.
 _...because we all hate to read._
 
