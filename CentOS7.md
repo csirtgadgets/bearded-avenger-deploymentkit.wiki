@@ -17,3 +17,6 @@ $ tar -zxvf bearded-avenger-deploymentkit-3.0.x.tar.gz
 $ cd bearded-avenger-deploymentkit-3.0.x
 $ CIF_ANSIBLE_ES=localhost:9200 sudo bash easybutton.sh
 ```
+
+# Advanced Help
+[Stuck, need some more advanced help?](https://csirtg.io/support)
