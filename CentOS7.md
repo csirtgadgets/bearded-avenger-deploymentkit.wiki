@@ -15,7 +15,7 @@ $ sudo bash easybutton.sh
 ```
 $ tar -zxvf bearded-avenger-deploymentkit-3.0.x.tar.gz
 $ cd bearded-avenger-deploymentkit-3.0.x
-$ CIF_ANSIBLE_ES=localhost:9200 sudo bash easybutton.sh
+$ sudo CIF_ANSIBLE_ES=localhost:9200 bash easybutton.sh
 ```
 
 # Advanced Help
