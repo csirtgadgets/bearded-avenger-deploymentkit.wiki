@@ -23,7 +23,7 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
     $ cd bearded-avenger-deploymentkit-3.0.x
     $ sudo bash easybutton.sh
     ```  
-3. Create an account on [CSIRTG](https://csirtg.io) to discover more feeds..
+3. Explore [CSIRTG](https://csirtg.io) to discover more feeds or even host your own!
 
 # Architecture
 ```
