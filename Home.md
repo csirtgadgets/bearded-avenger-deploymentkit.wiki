@@ -8,32 +8,22 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
  * [Known Issues](https://github.com/csirtgadgets/bearded-avenger/issues?labels=bug&state=open)  ... then check this.
  * [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  .. then email the list.
  * [Contributions](https://github.com/csirtgadgets/bearded-avenger/issues/new)  ... then send a pull-request :)
- * [Advanced Help](https://csirtg.io/support)
+ * [Advanced Help](https://csirtg.io/support) .. Partner with us!
 
 # Before You Dive Straight In
  * Check out the [Where do I start?](Where-do-I-start) Page
  * Glance over [The CIFv3 Book](The-CIFv3-Book)
 
-You don't need to memorize them- just know where they are in case you run into trouble along the way..
-
-
-# the EasyButton.
-_...because we all hate to read._
-
-In most cases; the default SQLite install should take 5-10min and look something like:  
-
+# the EasyButton (~10min)
 1. pull the [latest release of the DeploymentKit](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/releases)  
-1. bash the easy-button  
-```
-$ tar -zxvf bearded-avenger-deploymentkit-3.0.x.tar.gz
-$ cd bearded-avenger-deploymentkit-3.0.x
-$ sudo bash easybutton.sh
-```
+2. bash the easy-button  
 
-##### Fine Print
-_bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, non-LTS-release ubuntu, etc...) are highly discouraged and are generally not supported. **THIS INCLUDES 'DESKTOP' distro's that have a 'SERVER' counterpart** unless you have giant truck-loads of cash. then we'll consider it... maybe._
-
-Reference: https://groups.google.com/forum/#!topic/ci-framework/2A8Hhv9WG-g
+    ```
+    $ tar -zxvf bearded-avenger-deploymentkit-3.0.x.tar.gz
+    $ cd bearded-avenger-deploymentkit-3.0.x
+    $ sudo bash easybutton.sh
+    ```  
+3. Create an account on [CSIRTG](https://csirtg.io) to discover more feeds..
 
 # Architecture
 ```
@@ -51,3 +41,8 @@ csirtg-smrt +--> cifsdk  +--------->  cif-httpd +------------> cif-router +-----
 
                                         cifsdk
 ```
+
+##### Fine Print
+_bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, non-LTS-release ubuntu, etc...) are highly discouraged and are generally not supported. **THIS INCLUDES 'DESKTOP' distro's that have a 'SERVER' counterpart** unless you have giant truck-loads of cash. then we'll consider it... maybe._
+
+Reference: https://groups.google.com/forum/#!topic/ci-framework/2A8Hhv9WG-g
