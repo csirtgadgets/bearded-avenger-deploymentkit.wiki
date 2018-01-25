@@ -1,4 +1,9 @@
-# Ubuntu LTS Server (5-10min)
+# Ubuntu LTS 16.04.3 Server (5-10min)
+## Getting Started
+* Make sure you're running the latest release of 16.04.3 LTS (SERVER)
+* Make sure you're testing a vanilla install (no custom configurations, puppet, chef, etc)
+* Test WITHOUT using elasticsearch first (the default uses SQLite), make sure everything works with your configuration before diving into the elasticsearch setup
+* If something fails, [check and log an issue with your output](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/issues/new)
 
 ## SQLite 
 1. pull the [latest release of the DeploymentKit](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/releases)  
