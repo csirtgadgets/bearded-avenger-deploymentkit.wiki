@@ -26,6 +26,9 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 ## Install Failed
 
 * did you install using [an official deploykit release (eg: a tagged release, NOT from the master branch)?](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/releases)
+* Are you using the latest version of Ubuntu16 LTS (16.04.3) ?
+* Are you using a vanilla install to test with (no extra checked or un-checked boxes? customizations, puppet, chef, etc..) ?
+* Are you testing with the SQLite install?
 * did you check the logs? (`journalctl -u cif-* -n 2000`)
 * *before you log an issue*, make sure to include a snippet of your easybutton run and your logs to help scope what went wrong and where..
 
