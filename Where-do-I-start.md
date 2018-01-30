@@ -1,8 +1,9 @@
 # Overview
+### IF YOU ARE WORKING ON THE BOX WHERE YOU JUST INSTALLED THE EASY BUTTON- SKIP RE-INSTALLING THE CLIENT AND GO STRAIGHT TO THE EXAMPLES
 These integrations assume you have the [python SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py) successfully installed and a valid ~/.cif.yml config. Installing the python client is as easy as:
 
   ```bash
-$ pip install cifsdk==3.0.0a21
+  $ pip install 'cifsdk>=3.0.0b4'
   ```
 
 While CSIRT Gadgets **DOES NOT ENDORSE ANY of these projects or services**, we do our best to help bootstrap community integration. Please feel free to contribute integrations to the wiki!
