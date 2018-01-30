@@ -23,6 +23,7 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
     $ cd bearded-avenger-deploymentkit-3.0.x
     $ sudo bash easybutton.sh
     ```  
+3. You will find your user tokens in `~/.cif.yml` and the smrt token in `/etc/cif/csirtg-smrt.yml`
 3. Create an API token on [CSIRTG](https://csirtg.io) and add it to `/etc/cif/rules/csirtg.yml` [optional, unlocks more data]
 
 # Architecture
