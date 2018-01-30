@@ -9,6 +9,7 @@
 
 1. [Building a CIF Server](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Hardware)
 1. [Installing CIF](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki#the-easybutton)
+1. [Exploring Tokens](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Tokens)
 1. [Exploring Tags](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Tags)
 1. [Exploring Confidence](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Where-do-I-start-Confidence)
 1. [Exploring Timestamps](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/Timestamp)
