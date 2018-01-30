@@ -25,7 +25,7 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
     $ sudo su - cif
     $ cif -p
     ```  
-3. Your userspace tokens will be set here: `~/.cif.yml`
+3. Your userspace tokens will be set here: `~/.cif.yml` and `~/.cifrc`
 4. Create an API token on [CSIRTG](https://csirtg.io) and add it to `/etc/cif/rules/csirtg.yml` [optional, unlocks more data]
 5. Now on to the [Where do I start?](Where-do-I-start) Page
 
