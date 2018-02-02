@@ -4,6 +4,7 @@
 * [How do I customize the install to my own deployment?](#ansible-site)
 * [What is a Hunter | Gatherer?](#what-is-a-hunter)
 * [Why are Hunters off by Default?](#hunters-off-by-default)
+* [Why am I no longer seeing 'spam' or 'spamhaus' data?](#hunters-spam)
 * [Why is google.com in my feed?](#google-feed)
 * [DNS Warnings](#dns-warnings)
 * [ElasticSearch TroubleShooting](#elasticsearch)
@@ -63,6 +64,11 @@ CIF_HUNTER_THREADS=2
 and then restart cif-router.
 
 also see: https://github.com/csirtgadgets/bearded-avenger-deploymentkit/issues/7
+
+# Hunters Spam
+In v3, 'hunters' (aka: cif-workers in v2) are turned off by default, there-for data you may have been used to seeing in v2 may no longer show up in v3. To resolve this, see the 'Hunters off by default' FAQ above to turn this back on. Be sure to give your CIFv3 instance a few days to resolve some data before logging an issue.
+
+ref: https://groups.google.com/forum/#!topic/ci-framework/nbp2KIj_F6k
 
 ## Google Feed
 
