@@ -68,6 +68,8 @@ also see: https://github.com/csirtgadgets/bearded-avenger-deploymentkit/issues/7
 # Hunters Spam
 In v3, 'hunters' (aka: cif-workers in v2) are turned off by default, there-for data you may have been used to seeing in v2 may no longer show up in v3. To resolve this, see the 'Hunters off by default' FAQ above to turn this back on. Be sure to give your CIFv3 instance a few days to resolve some data before logging an issue.
 
+If you like their data and want more of it, while we don't endorse them specifically, it may be worth [reaching out](https://www.spamhaustech.com/protecting-mail-streams/) and building a relationship with them.
+
 ref: https://groups.google.com/forum/#!topic/ci-framework/nbp2KIj_F6k
 
 ## Google Feed
