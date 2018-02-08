@@ -58,7 +58,14 @@ In the latest default install we're leaving those blank on purpose. We've had nu
 To turn hunters back on, modify `/etc/cif.env` or `/etc/defaults/cif` to include the following lines:
 
 ```
+# this will enable 2 hunter threads, scale up slowly to 4 or 6 as you add larger URL or FQDN feeds
 CIF_HUNTER_THREADS=2
+
+# by default, hunters will NOT do things that access the network (dns resolution, etc). enabling this
+# will tell the more advanced hunters to start reversing data that requires a network lookup
+# start with just enabling the basic hunters above, then slowly add this and keep an eye on your outbound
+# port 53 (DNS) traffic.
+CIF_HUNTERS_ADVANCED=1 
 ```
 
 and then restart cif-router.
