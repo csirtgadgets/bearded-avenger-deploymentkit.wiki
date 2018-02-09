@@ -7,9 +7,10 @@
 1. tweak deploymentkit global_vars
 1. test blank
 1. reboot test (for things like /var/lib /var/run/cif ...)
-1. push cif-ansible-role tags (import too)
 1. tag bearded-avenger release
-1. test blank against master / release tag
+1. adjust tag and push cif-ansible-role tags (import too in galaxy)
+1. remove deploymentkit/roles/csirtgadgets.cif
+1. adjust deploymentkit/ansible.sh csirtgadgets.cif version
 1. test checkout of deploymentkit master on blank
 1. reboot
 1. tag deploymentkit
