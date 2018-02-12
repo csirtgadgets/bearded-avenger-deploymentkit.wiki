@@ -26,7 +26,21 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
     $ cif -p
     ```  
 3. Your userspace tokens will be set here: `~/.cif.yml` and `~/.cifrc`
-4. Create an API token on [CSIRTG](https://csirtg.io) and add it to `/etc/cif/rules/csirtg.yml` [optional, unlocks more data]
+4. Create an API token on [CSIRTG](https://csirtg.io) and add it to `/etc/cif/rules/csirtg.yml` [optional, gets you free access to more data]
+4. `csirtg-smrt` will take ~5min to start running after initial install is complete, and a few more minutes there-after to do it's initial processing run. After ~15 to 20min, test for data by running:  
+  
+    ```
+    $ sudo su - cif
+    $ cif --itype ipv4 --tags scanner -d
+    ```
+    
+    If no data is returned, check the logs to make sure everything is running properly:  
+
+    ```
+    $ sudo journalctl -fu csirtg-smrt*
+    $ sudo journalctl -fu cif-router*
+    ```
+
 5. Now on to the [Where do I start?](Where-do-I-start) Page
 
 # Architecture
