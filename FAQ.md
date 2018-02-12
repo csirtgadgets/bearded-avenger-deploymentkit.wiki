@@ -35,7 +35,7 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 * *before you log an issue*, make sure to include a snippet of your easybutton run and your logs to help scope what went wrong and where..
 
 ## Query Failed
-After running the easy-button, if the queries are failing, make sure you're logged in as the "cif" user, not root or your normal user. The easybutton installs `~/.cif.yml` to /home/cif which contains the necessarily tokens for accessing your CIF instance.
+After running the easy-button, if the queries are failing, make sure you're logged in as the `cif` user, not root or your normal user. The easybutton installs `~/.cif.yml` to `/home/cif/.cif.yml` which contains the necessarily tokens for accessing your CIF instance.
 
 ## Ansible Site
 Ansible is your friend- the easybutton is just an example of how to build an all-in-one demo box. Production environments require a bit more TLC. Check out:
