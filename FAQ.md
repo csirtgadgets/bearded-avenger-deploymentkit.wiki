@@ -1,6 +1,7 @@
 * [Asking for help](#asking-for-help)
 * [I ran the easybutton, but the install failed?](#install-failed)
 * [Is 'Ubuntu LTS Desktop' supported?](#ubuntu-lts-desktop)
+* [Why aren't queries working?](#query-failed)
 * [How do I customize the install to my own deployment?](#ansible-site)
 * [What is a Hunter | Gatherer?](#what-is-a-hunter)
 * [Why are Hunters off by Default?](#hunters-off-by-default)
@@ -32,6 +33,9 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 * Are you testing with the SQLite install?
 * did you check the logs? (`journalctl -u cif-* -n 2000`)
 * *before you log an issue*, make sure to include a snippet of your easybutton run and your logs to help scope what went wrong and where..
+
+## Query Failed
+After running the easy-button, if the queries are failing, make sure you're logged in as the "cif" user, not root or your normal user. The easybutton installs `~/.cif.yml` to /home/cif which contains the necessarily tokens for accessing your CIF instance.
 
 ## Ansible Site
 Ansible is your friend- the easybutton is just an example of how to build an all-in-one demo box. Production environments require a bit more TLC. Check out:
