@@ -41,7 +41,9 @@ Welcome to the Bearded-Avenger Deployment Kit! This Kit will help you get CIFv3 
     $ sudo journalctl -fu cif-router*
     ```
 
-5. Now on to the [Where do I start?](Where-do-I-start) Page
+    Need more help? Check out the [FAQ](FAQ) Page.
+
+5. Now on to [Where do I start?](Where-do-I-start)
 
 # Architecture
 ```
