@@ -37,6 +37,12 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 ## Query Failed
 After running the easy-button, if the queries are failing, make sure you're logged in as the `cif` user, not root or your normal user. The easybutton installs `~/.cif.yml` to `/home/cif/.cif.yml` which contains the necessarily tokens for accessing your CIF instance.
 
+Also- if you're not getting results right after the install, that's OK. `csirtg-smrt` takes a few minutes to run, and the hunters take a few minutes to process the data. Give your system some time to get through a few data passes before logging an issue. Then try a query like:
+
+```bash
+$ cif --itype ipv4 --tags scanner --confidence 2
+```
+
 ## Ansible Site
 Ansible is your friend- the easybutton is just an example of how to build an all-in-one demo box. Production environments require a bit more TLC. Check out:
 
