@@ -13,7 +13,7 @@
 * [What open source feeds come out of the box?](#what-open-source-feeds-come-out-of-the-box)
 * [What version of elasticsearch has this been tested with?](#elasticsearch-version)
 * [How do I check to see if the tokens were created in elasticsearch?](#elasticsearch-tokens)
-* [Something odd is happening, what logs do i check?](#logs)
+* [Something odd is happening, what logs do i check?](#searching-logs)
 
 ## Asking for help
 if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new) (**be sure to fill out the issue template completely with logs, etc**) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
