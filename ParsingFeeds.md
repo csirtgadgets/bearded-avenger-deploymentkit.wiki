@@ -81,7 +81,7 @@ feeds:
 ### Common Parameters
 
 | Parameter Name | Values | Description | Required |
-|---|---|---|---|---|
+|---|---|---|---|
 | parser | \<string\> | regex, csv, html, pipe, rss, delim, json, rss, text | no [default: regex] |
 | pattern | \<string\> | Perl regex with capturing | no |
 | values | \<string\> | Used with pattern, map; <words here> | no |
