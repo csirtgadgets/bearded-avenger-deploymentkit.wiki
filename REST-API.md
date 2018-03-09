@@ -65,6 +65,13 @@ $ curl -i -k -H "Authorization: Token token=1234..." 'https://localhost/indicato
 []
 ```
 
+### CREATE
+```bash
+$ curl -i -k -H "Content-Type: application/json" \
+-XPOST -H "Authorization: Token token=b32abc05951f e38e681bdc4cc98f25ace9319be89dde..." \
+'http://localhost:5000/indicators' -d '{"indicator":"example.com", "group": "everyone"}'
+```
+
 ### DELETE
 ```bash
 $ curl -i -k -H "Content-Type: application/json" -XDELETE -H "Authorization: Token token=1234..." 'https://localhost/indicators' -d '{"id":"2"}'
