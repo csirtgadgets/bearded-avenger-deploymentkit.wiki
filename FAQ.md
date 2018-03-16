@@ -14,6 +14,7 @@
 * [What version of elasticsearch has this been tested with?](#elasticsearch-version)
 * [How do I check to see if the tokens were created in elasticsearch?](#elasticsearch-tokens)
 * [Something odd is happening, what logs do i check?](#searching-logs)
+* [How do I turn on debugging for csirtg-smrt?](#smrt-debugging)
 
 ## Asking for help
 if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new) (**be sure to fill out the issue template completely with logs, etc**) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
@@ -148,4 +149,17 @@ Currently the 5.6.x series.
 ```bash
 $ sudo systemctrl restart cif-router
 $ sudo journalctl -fu cif-* -n 2000
+```
+
+## Smrt debugging
+To enable csirtg-smrt debugging in service mode, you need to modify the `/etc/systemd/system/csirtg-smrt.service` file and reload systemd:
+
+```
+$ vi /etc/systemd/system/csirtg-smrt.service
+
+ExecStart=../csirtg-smrt --remember --service ... -d
+
+$ systemctl daemon-reload
+$ systemctl csirtg-smrt restart
+$ journalctl -fu csirtg-smrt*
 ```
