@@ -1,11 +1,10 @@
 # UNDER CONSTRUCTION
 
 1. link cif-ansible-role to deploymentkit/roles/csirtgadgets.cif
-1. test sqlite
-1. test es
+1. test sqlite && es
 1. merge master
-1. tweak deploymentkit global_vars
-1. test blank
+1. tweak `cif_version` in deploymentkit/global_vars.yml
+1. test `helpers/test_ubuntu_blank.sh`
 1. reboot test (for things like /var/lib /var/run/cif ...)
 1. tag bearded-avenger release
 1. adjust cif-ansible-role/defaults/main.yml version
