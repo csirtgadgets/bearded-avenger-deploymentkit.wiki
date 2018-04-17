@@ -1,7 +1,7 @@
 # THERE IS CURRENTLY AN ISSUE WITH ONE OF OUR UPSTREAM DEPS: MAXMIND WHICH CAUSES INSTALLS TO FAIL
 See [this thread](https://groups.google.com/forum/#!topic/ci-framework/rjnR2QH7Y6g) for more info before getting started.
 
-We're working on a work-around for this.
+We're working on a [work-around](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/issues/37) for this.
 
 https://support.maxmind.com/geolite-legacy-discontinuation-notice/   
 https://blog.maxmind.com/2018/04/11/we-are-listening-latitude-and-longitude-will-remain-in-geolite2-databases/ 
