@@ -16,6 +16,7 @@
 * [Something odd is happening, what logs do i check?](#searching-logs)
 * [How do I turn on debugging for csirtg-smrt?](#smrt-debugging)
 * [Why does ASN resolution no longer work?](#asn-resolution)
+* [Why am I getting an 'Unauthorized' when trying to ping CIF?](#unauthorized)
 
 ## Asking for help
 if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new) (**be sure to fill out the issue template completely with logs, etc**) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
@@ -170,3 +171,10 @@ MaxMind stopped providing some of their free databases.
 
 https://groups.google.com/forum/#!topic/ci-framework/rjnR2QH7Y6g  
 https://blog.maxmind.com/2018/01/02/discontinuation-of-the-geolite-legacy-databases/
+
+## Unauthorized
+Usually this is because either there is a token mix-match, or no token found. 
+
+* run `$ cif-tokens` as the `cif` user, make sure the tokens are there and they match your tokens
+* check `env | grep CIF` variables, are your tokens there and do they match?
+* check `/home/cif/.cif.yml`, do you see `token: aaabbbccc...`
