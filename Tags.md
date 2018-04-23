@@ -9,6 +9,7 @@ Default tags shipped with CIF:
 * scanner
 * search
 * suspicious
+* bruteforce
 * whitelist
 
 You can see an example on how to search by tags with this command:
