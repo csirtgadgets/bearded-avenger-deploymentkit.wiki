@@ -1,5 +1,6 @@
 * [Asking for help](#asking-for-help)
 * [I ran the easybutton, but the install failed?](#install-failed)
+* [Something odd is happening, what logs do i check?](#searching-logs)
 * [Is 'Ubuntu LTS Desktop' supported?](#ubuntu-lts-desktop)
 * [Why aren't queries working?](#query-failed)
 * [How do I customize the install to my own deployment?](#ansible-site)
@@ -13,7 +14,6 @@
 * [What open source feeds come out of the box?](#what-open-source-feeds-come-out-of-the-box)
 * [What version of elasticsearch has this been tested with?](#elasticsearch-version)
 * [How do I check to see if the tokens were created in elasticsearch?](#elasticsearch-tokens)
-* [Something odd is happening, what logs do i check?](#searching-logs)
 * [How do I turn on debugging for csirtg-smrt?](#smrt-debugging)
 * [Why does ASN resolution no longer work?](#asn-resolution)
 * [Why am I getting an 'Unauthorized' when trying to ping CIF?](#unauthorized)
@@ -46,6 +46,22 @@ Also- if you're not getting results right after the install, that's OK. `csirtg-
 ```bash
 $ cif --itype ipv4 --tags scanner --confidence 2
 ```
+
+## Searching Logs
+1. Make sure you enable the following vars variables in /etc/cif.env
+
+    ``` 
+    CIF_ROUTER_TRACE=1 
+    CIF_STORE_TRACE=1 
+    CIF_HTTPD_TRACE=1 
+    ```  
+1. Restart `cif-router` and `cif-httpd` and then check the logs  
+
+    ```bash
+    $ sudo systemctrl restart cif-router
+    $ sudo systemctrl restart cif-httpd
+    $ sudo journalctl -fu cif-* -n 2000
+    ```  
 
 ## Ansible Site
 Ansible is your friend- the easybutton is just an example of how to build an all-in-one demo box. Production environments require a bit more TLC. Check out:
@@ -144,14 +160,6 @@ Currently the 5.6.x series.
 
 ## Elasticsearch Tokens
 `$ curl -XGET localhost:9200/tokens/_search?pretty`
-
-## Searching Logs
-1. Make sure you enable the `CIF_ROUTER_TRACE=1` variable in /etc/cif.env
-1. Restart cif-router and check the logs
-```bash
-$ sudo systemctrl restart cif-router
-$ sudo journalctl -fu cif-* -n 2000
-```
 
 ## Smrt debugging
 To enable csirtg-smrt debugging in service mode, you need to modify the `/etc/systemd/system/csirtg-smrt.service` file and reload systemd:
