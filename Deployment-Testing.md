@@ -1,7 +1,9 @@
 # UNDER CONSTRUCTION
 
 1. link cif-ansible-role: `ln -sf ../cif-ansible-role deploymentkit/roles/csirtgadgets.cif`
-1. test sqlite && es
+1. test sqlite && es 
+    * `bash helpers/test_ubuntu16.sh`
+    * `bash helpers/test_ubuntu16_es.sh`
 1. merge master
 1. tweak `cif_version` in deploymentkit/global_vars.yml
 1. test `helpers/test_ubuntu_blank.sh`
