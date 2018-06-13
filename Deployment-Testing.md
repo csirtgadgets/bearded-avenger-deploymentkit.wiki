@@ -1,6 +1,6 @@
 # UNDER CONSTRUCTION
 
-1. link cif-ansible-role to deploymentkit/roles/csirtgadgets.cif
+1. link cif-ansible-role: `ln -sf ../cif-ansible-role deploymentkit/roles/csirtgadgets.cif`
 1. test sqlite && es
 1. merge master
 1. tweak `cif_version` in deploymentkit/global_vars.yml
