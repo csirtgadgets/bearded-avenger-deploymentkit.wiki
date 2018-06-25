@@ -54,6 +54,8 @@ $ cif --itype ipv4 --tags scanner --confidence 2
     CIF_ROUTER_TRACE=1 
     CIF_STORE_TRACE=1 
     CIF_HTTPD_TRACE=1 
+    CIF_HUNTER_TRACE=1
+    CIF_GATHERER_TRACE=1
     ```  
 1. Restart `cif-router` and `cif-httpd` and then check the logs  
 
