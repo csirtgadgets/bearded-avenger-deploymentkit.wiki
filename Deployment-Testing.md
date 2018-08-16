@@ -5,7 +5,7 @@
     * `bash helpers/test_ubuntu16.sh`
     * `bash helpers/test_ubuntu16_es.sh`
 1. merge master
-1. tweak `cif_version` in deploymentkit/global_vars.yml
+1. tweak `cif_version` in `deploymentkit/global_vars.yml`
 1. test `helpers/test_ubuntu_blank.sh`
 1. tag bearded-avenger release
 1. set new release version in `cif-ansible-role/defaults/main.yml`
