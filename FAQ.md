@@ -40,6 +40,16 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 * *before you log an issue*, make sure to include a snippet of your easybutton run and your logs to help scope what went wrong and where..
 
 ## Proxies
+Everything under the hood uses the [Python Requests](http://docs.python-requests.org/en/master/user/advanced/#proxies). This means you need to set the correct environmental var's for both `csirtg-smrt` and the `cif` command to pick up your proxy. In the case of `csirtg-smrt` it means adjusting the /etc/smrt.env so the `csirtg-smrt` service picks up these variables.
+
+```
+CIF_LOGLEVEL=INFO
+...
+
+HTTPS_PROXY=localhost:8443
+```
+
+Be sure to execute a `systemctrl daemon-reload && systemctrl restart csirtg-smrt` so the values are picked up correctly.
 
 ## Query Failed
 After running the easy-button, if the queries are failing, make sure you're logged in as the `cif` user, not root or your normal user. The easybutton installs `~/.cif.yml` to `/home/cif/.cif.yml` which contains the necessarily tokens for accessing your CIF instance.
