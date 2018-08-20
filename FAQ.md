@@ -39,6 +39,8 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 * did you check the logs? (`journalctl -u cif-* -n 2000`)
 * *before you log an issue*, make sure to include a snippet of your easybutton run and your logs to help scope what went wrong and where..
 
+## Proxies
+
 ## Query Failed
 After running the easy-button, if the queries are failing, make sure you're logged in as the `cif` user, not root or your normal user. The easybutton installs `~/.cif.yml` to `/home/cif/.cif.yml` which contains the necessarily tokens for accessing your CIF instance.
 
