@@ -1,5 +1,8 @@
 Tokens are used for authorization. Tokens are managed by the ```cif-tokens``` tool. 
 
+## Existing Tokens
+Check to make sure either `CIF_TOKEN` is set in your environment, or your ~/.cif.yml file has a token in it. If you don't have either of these, locate the `/var/lib/cif/cif.sqlite` database and do a `select * from tokens;` to see what tokens were already generated for you.
+
 ### List tokens
 
 Run the cif-tokens tool with no command line switches
