@@ -8,7 +8,7 @@ Check to make sure either `CIF_TOKEN` is set in your environment, or your `~/.ci
 Run the cif-tokens tool with no command line switches
 
 ```
-$ cif-tokens
+$ CIF_TOKEN=1234.. cif-tokens [--token 1234...]
 username       groups   admin read write acl expires revoked token                                                           
 csirtg-smrt       everyone            yes                       cbe063846786db05ebe494475f65efde533749ba516206c17c65580218b96a7b
 admin everyone       yes  yes                       ab284e119df6e40f55681d854a76dc4dc1c09b65ea8689d02d993e939c408460
