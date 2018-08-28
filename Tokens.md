@@ -12,10 +12,10 @@ admin everyone       yes  yes                       ab284e119df6e40f55681d854a76
 ...
 ```
 
-### Add a user
+### Create a new User
 
 ```
-$ cif-tokens --new --user john.smith@example.com
+$ cif-tokens --create --user john.smith@example.com
 username               groups   admin read write acl expires revoked token                                                           
 john.smith@example.com everyone       yes                            b76b0ac05393936c34aa3151f3d0a123f822e6c83f73c887fd0f3de96c15797b
 ```
