@@ -5,7 +5,7 @@ Check to make sure either `CIF_TOKEN` is set in your environment, or your `~/.ci
 
 ### List tokens
 
-Run the cif-tokens tool with no command line switches
+Run the cif-tokens tool with no extra command line switches
 
 ```
 $ CIF_TOKEN=1234.. cif-tokens [--token 1234...]
