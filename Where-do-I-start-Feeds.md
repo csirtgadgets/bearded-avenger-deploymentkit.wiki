@@ -20,12 +20,12 @@ With those minimum characteristics we would expect that people would apply addit
 * indicator type: fqdn, Confidence: 9, Type (tags): phishing, Period: today, Output format: csv 
 
   ```
-  cif --feed --itype fqdn -c 9 --tags phishing --today -f csv
+  cif --feed --itype fqdn --confidence 9 --tags phishing --today -f csv
   ```
 * indicator type: fqdn, Confidence: 8, Type (tags): botnet, Period: today, Output format: bind
 
   ```
-  cif --feed --itype fqdn -c 8 --tags botnet --today -f bind
+  cif --feed --itype fqdn --confidence 8 --tags botnet --today -f bind
   ```
 
 ### IPv4
@@ -33,12 +33,12 @@ With those minimum characteristics we would expect that people would apply addit
 * indicator type: ipv4, Confidence: 8, Output format: csv 
 
   ```
-  cif --feed --itype ipv4 -c 8 --last-day -f csv
+  cif --feed --itype ipv4 --confidence 8 --last-day -f csv
   ```
 * indicator type: ipv4, Confidence: 8, Type (tags): exploit, Output format: csv
 
   ```
-  cif --feed --itype ipv4 -c 9 --tags exploit --last-day -f csv
+  cif --feed --itype ipv4 --confidence 9 --tags exploit --last-day -f csv
   ```
 
 ### URL
@@ -46,12 +46,12 @@ With those minimum characteristics we would expect that people would apply addit
 * indicator type: url, Confidence: 8, Type (tags): phishing, Period: last-day, Output format: json
 
   ```
-  cif --feed --itype url -c 8 --tags phishing --last-day -f json
+  cif --feed --itype url --confidence 8 --tags phishing --last-day -f json
   ```
 * indicator type: url, Confidence: 7, Type (tags): malware, Period: today, Output format: csv
 
   ```
-  cif --feed --itype url -c 7 --tags malware --today -f csv
+  cif --feed --itype url --confidence 7 --tags malware --today -f csv
   ```
 
 ### Email
@@ -59,7 +59,7 @@ With those minimum characteristics we would expect that people would apply addit
 * indicator type: email, Confidence: 7, Type (tags): phishing, Period: last-day, Output format: csv
   
   ```
-  cif --feed --itype email -c 7 --tags phishing --last-day -f csv
+  cif --feed --itype email --confidence 7 --tags phishing --last-day -f csv
   ```
 
 ### IPv6
@@ -67,7 +67,7 @@ With those minimum characteristics we would expect that people would apply addit
 * indicator type: ipv6, Confidence: 7, Type (tags): scanner, Period: today, Output format: csv
   
   ```
-  cif --feed --itype ipv6 -c 7 --tags scanner --today -f csv
+  cif --feed --itype ipv6 --confidence 7 --tags scanner --today -f csv
   ```
 
 
