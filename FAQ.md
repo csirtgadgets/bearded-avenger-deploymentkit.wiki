@@ -51,7 +51,7 @@ CIF_LOGLEVEL=INFO
 HTTPS_PROXY=localhost:8443
 ```
 
-Be sure to execute a `systemctrl daemon-reload && systemctrl restart csirtg-smrt` so the values are picked up correctly.
+Be sure to execute a `systemctl daemon-reload && systemctl restart csirtg-smrt` so the values are picked up correctly.
 
 ## Query Failed
 After running the easy-button, if the queries are failing, make sure you're logged in as the `cif` user, not root or your normal user. The easybutton installs `~/.cif.yml` to `/home/cif/.cif.yml` which contains the necessarily tokens for accessing your CIF instance.
@@ -75,8 +75,8 @@ $ cif --itype ipv4 --tags scanner --confidence 2
 1. Restart `cif-router` and `cif-httpd` and then check the logs  
 
     ```bash
-    $ sudo systemctrl restart cif-router
-    $ sudo systemctrl restart cif-httpd
+    $ sudo systemctl restart cif-router
+    $ sudo systemctl restart cif-httpd
     $ sudo journalctl -fu cif-* -n 2000
     ```  
 
