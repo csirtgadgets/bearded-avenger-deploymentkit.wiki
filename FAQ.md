@@ -111,7 +111,7 @@ ref:
 ## Hunters off by default
 In the latest default install we're leaving those blank on purpose. We've had numerous issues over the years with new users who didn't quite understand what hunters (formally cif-worker) did, and why the default install wreaked havoc on their system (network traffic, cpu utilization, as hunters churned through messages). There's still some FAQ work to be done around this specific question and the best ways to turn them back on by default..
 
-To turn hunters back on, modify `/etc/cif.env` or `/etc/defaults/cif` to include the following lines:
+To turn hunters back on, modify `/etc/cif.env` or `/etc/default/cif` to include the following lines:
 
 ```
 # this will enable 2 hunter threads, scale up slowly to 4 or 6 as you add larger URL or FQDN feeds
