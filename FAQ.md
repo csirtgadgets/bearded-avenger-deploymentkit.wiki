@@ -196,7 +196,7 @@ $ vi /etc/systemd/system/csirtg-smrt.service
 ExecStart=../csirtg-smrt --remember --service ... -d
 
 $ systemctl daemon-reload
-$ systemctl csirtg-smrt restart
+$ systemctl restart csirtg-smrt
 $ journalctl -fu csirtg-smrt*
 ```
 
