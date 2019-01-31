@@ -2,6 +2,7 @@
 
 ## The Short Way
 1. checkout bearded-avenger/master
+1. checkout bearded-avenger-deploymentkit under bearded-avenger/deploymentkit
 1. test sqlite && es 
     * `bash helpers/test_ubuntu16.sh`
     * `bash helpers/test_ubuntu16_es.sh`
