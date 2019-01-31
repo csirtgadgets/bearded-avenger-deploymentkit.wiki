@@ -1,5 +1,17 @@
 # UNDER CONSTRUCTION
 
+## The Short Way
+1. checkout bearded-avenger/master
+1. test sqlite && es 
+    * `bash helpers/test_ubuntu16.sh`
+    * `bash helpers/test_ubuntu16_es.sh`
+1. if everything checks out OK, tag the release
+1. checkout deploymentkit
+1. tweak `cif_version` in `deploymentkit/global_vars.yml` to `the new version (eg: 3.0.X)`
+1. merge the changes
+1. tag bearded-avenger-deploymentkit release
+
+# The Long Way
 1. link cif-ansible-role: `ln -sf ../cif-ansible-role deploymentkit/roles/csirtgadgets.cif`
 1. test sqlite && es 
     * `bash helpers/test_ubuntu16.sh`
